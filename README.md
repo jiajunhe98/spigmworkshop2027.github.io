@@ -4,9 +4,11 @@ The public workshop is at [spigmworkshop2027.github.io](https://spigmworkshop202
 
 ## Updating the site
 
-- Edit dates and the Slack invitation in `_data/workshop.yml`. Set `openreview` to the submission venue URL when it opens. The homepage and all three calls use this value.
+- Edit the workshop date, location, submission timeline and Slack invitation in `_data/workshop.yml`. Set `openreview` to the submission venue URL when it opens. The homepage and all three calls use this value.
 - Update speakers, panelists, affiliations and profile links in `_data/people.yml`. The panel list also appears in the schedule.
 - Edit the calls in `_pages/call.md`, `_pages/call_tiny.md` and `_pages/call_ai.md`. Their front matter supplies the homepage summaries, page counts, navigation order and template links.
+
+The main call and Tiny Paper call both include the ICLR financial assistance statement from `_includes/tiny-paper-notice.html`. Keep the wording in sync with the workshop chairs’ instructions.
 
 ## Submission templates
 

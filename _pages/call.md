@@ -15,6 +15,8 @@ nav: true
 nav_order: 4
 ---
 
+For a short, self-contained contribution, see the [Call for Tiny Papers]({{ '/submissions/tiny-papers/' | relative_url }}). Tiny paper authors can [apply separately for financial assistance](#financial-assistance) from ICLR.
+
 ## Topics
 
 We invite theoretical and empirical work across the following areas and welcome related topics.

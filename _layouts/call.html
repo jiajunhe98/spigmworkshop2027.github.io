@@ -31,10 +31,14 @@ layout: spigm
       {{ content }}
       <h2 id="review-process">Review and presentation</h2>
       <p>{{ page.review }}</p>
+      <p>We ask human reviewers to follow the <a href="https://iclr.cc/Conferences/2027/AIPolicyForReviewers">ICLR 2027 AI Policy for Reviewers</a> and disclose any AI assistance. Organizers and reviewers will recuse themselves from papers involving their own institution, recent collaborators or other conflicts of interest.</p>
       <p>All accepted papers will be presented as posters. {{ page.presentation }}</p>
       <h2 id="openreview">How to submit</h2>
-      <p>{% if workshop.openreview %}<a href="{{ workshop.openreview }}">Submit on OpenReview</a> and select <strong>{{ page.track_name }}</strong>.{% else %}We plan to open submissions in {{ workshop.opening | replace: 'Early', 'early' }}. We’ll post the OpenReview link here. Select <strong>{{ page.track_name }}</strong> when submitting.{% endif %}</p>
-      <p>All three tracks are non-archival. Accepted papers will be public on OpenReview and listed on iclr.cc. Organizers and reviewers with conflicts of interest will recuse themselves.</p>
+      <p>All three tracks are non-archival. {% if workshop.openreview %}<a href="{{ workshop.openreview }}">Submit on OpenReview</a> and select <strong>{{ page.track_name }}</strong>.{% else %}We’ll post the OpenReview link here when submissions open in {{ workshop.opening | replace: 'Early', 'early' }}. Select <strong>{{ page.track_name }}</strong> on the submission form.{% endif %}</p>
+      <p>By <strong>{{ workshop.notification }} at {{ workshop.notification_time }}</strong>, we’ll notify all authors of our decisions, publish the titles and author names of accepted papers on OpenReview and list those papers on <a href="https://iclr.cc/Conferences/2027/">iclr.cc</a>. PDFs and reviews may become public later.</p>
+      {% if page.track == 'main' or page.track == 'tiny' %}
+        {% include tiny-paper-notice.html %}
+      {% endif %}
     </article>
   </div>
   <nav class="other-calls" aria-label="Other submission tracks">
