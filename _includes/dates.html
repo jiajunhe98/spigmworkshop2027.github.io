@@ -1,0 +1,13 @@
+{% assign workshop = site.data.workshop %}
+<div class="dates">
+  <h2>Important dates</h2>
+  <p>Tentative timeline for all three tracks</p>
+  <dl>
+    <div><dt>OpenReview opens</dt><dd>{{ workshop.opening }}</dd></div>
+    <div class="due"><dt>Submission deadline</dt><dd>{{ workshop.deadline }} (AoE)</dd></div>
+    <div><dt>Review &amp; discussion</dt><dd>{{ workshop.review }}</dd></div>
+    <div><dt>Meta-review &amp; decisions</dt><dd>{{ workshop.decisions }}</dd></div>
+    <div><dt>Author notification</dt><dd>{{ workshop.notification }}<br>{{ workshop.notification_time }}</dd></div>
+  </dl>
+  <p>AoE means Anywhere on Earth.</p>
+</div>

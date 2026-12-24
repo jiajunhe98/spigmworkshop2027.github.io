@@ -1,0 +1,111 @@
+% SPIGM 2027 | AI RESEARCH TRACK | 4-9 pages of main text.
+% Keep the [ai] option and the header/footer marks on every page.
+% Replace all guidance, the example reference and the illustrative log.
+\documentclass{article}
+\usepackage{iclr2027_conference,times}
+\usepackage[ai]{spigm2027}
+\input{math_commands.tex} % Optional ICLR math notation
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\title{Title of your AI-led investigation}
+\author{Author Name \\ Affiliation \\ \texttt{email@example.org}}
+% \iclrfinalcopy  % Uncomment only for the accepted version.
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+State the problem in probabilistic inference or generative modeling, what
+the AI system investigated, what it found and how you verified the result.
+Include the key limitation or failure if it changes the interpretation.
+\end{abstract}
+
+% Keep this short record on page 1. Fill in all four arguments.
+\researchroles
+  {Name the system, model version and tools available to it.}
+  {Identify the scientific decisions, derivations or experiments the system carried out.}
+  {State who chose the problem, intervened or corrected the work, and when.}
+  {Summarize how the central claim was checked and by whom.}
+
+% Delete only the following instruction paragraph when writing your report.
+\paragraph{Report format.}
+Use \textbf{4--9 pages of main text}. References, disclosure statements and
+supporting appendices are excluded. \textbf{Keep both AI Research Track marks
+on every page}, including references and appendices. This shortened example
+shows the suggested four-part report. Each person may coauthor at most two
+submissions to this track.
+
+\section{Research problem}
+Define a concrete problem, its scientific importance and the criteria for
+meaningful progress. For example, an investigation of variational inference
+\citep{blei2017vi} could ask which approximation errors persist as computation
+increases. Specify what evidence would answer the question.
+
+\section{Why AI for this problem?}
+Explain why the problem is suitable for AI-led investigation. Which steps
+require scientific judgment? Which can be tested automatically? State the
+initial plan, why you chose it and what could make automation fail.
+
+\section{AI prompts and research workflow}
+\paragraph{Starting conditions.}
+Document the initial instructions, data, model settings, tools and available
+compute. Separate resources provided by people from those the agent selected.
+\paragraph{Decisions and interventions.}
+Trace how the system proposed, tested, revised or abandoned ideas. Identify
+each human intervention, when it occurred, its purpose and its effect.
+Point to the prompts, code and interaction records that support the account.
+
+% This page break is for the preview only. Let your report flow naturally.
+\newpage
+\section{AI-developed methods and results}
+\subsection{Methods and findings}
+Explain what the system developed. Give the relevant derivations, algorithms
+or experiments and their outcomes. Identify any changes made by human authors,
+including fixes to code, proofs, analysis or writing. Make the scientific
+contribution clear even to a reader who has not seen the agent transcript.
+
+\subsection{Validation}
+For each central claim, identify the test, independent calculation, baseline
+or proof check used to assess it. State who performed the check. Report the
+result, uncertainty and any remaining discrepancy. Include enough code and
+interaction records for a reviewer to reproduce the main results.
+
+\subsection{Failures and limitations}
+Describe consequential failed attempts, discarded hypotheses and limits of the
+evidence. An unsuccessful investigation can be informative. Explain what it
+reveals about the problem or the way the system approached it.
+
+% End of main text. Keep a separate disclosure even with the page-one summary.
+\subsection*{AI use statement}
+Describe the AI contribution to the investigation and to the report itself.
+Explain how the human authors checked the claims, citations and artifacts,
+what they corrected, and what remains unverified. AI-generated writing is
+permitted in this track. Human authors remain responsible for accuracy,
+originality, attribution and validity.
+
+\bibliographystyle{iclr2027_conference}
+\bibliography{references}
+
+\appendix
+\section{Supporting records}
+% Replace this guide with your own records or an index into supporting files.
+Organize the supporting material so that reviewers can trace a result back
+to the instruction, decision and run that produced it. Use the table below
+as an example index. Replace the prompts in the right column with the actual
+filenames, run identifiers or appendix references.
+
+\begin{center}
+\begin{tabular}{@{}p{0.27\linewidth}p{0.68\linewidth}@{}}
+\toprule
+\textbf{Record} & \textbf{What to include} \\
+\midrule
+Initial task & Original prompt, model version, tools and resource limits. \\
+Research decisions & Relevant exchanges, rejected approaches and changes of plan. \\
+Human interventions & Timing, reason for each intervention and resulting changes. \\
+Verification & Code, data, seeds, commands and outputs for the central checks. \\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{document}

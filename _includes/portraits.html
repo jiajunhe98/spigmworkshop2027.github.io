@@ -1,0 +1,17 @@
+<ul class="portraits">
+  {% for person in group %}
+    <li>
+      <a href="{{ person.url | escape }}" target="_blank" rel="noopener noreferrer">
+        {% if person.photo %}
+          <img src="{{ person.photo | prepend: '/assets/img/crop/' | relative_url }}" alt="" loading="lazy">
+        {% else %}
+          <span class="monogram" aria-hidden="true">{{ person.initials }}</span>
+        {% endif %}
+        <span class="bio">
+          <strong>{{ person.name }}</strong>
+          <span>{{ person.affiliation }}</span>
+        </span>
+      </a>
+    </li>
+  {% endfor %}
+</ul>
