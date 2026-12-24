@@ -73,13 +73,19 @@ strong { color: var(--ink); }
 .menu-toggle { display: none; }
 
 /* Homepage */
-.hero { display: grid; grid-template-columns: 51% 49%; align-items: center; padding: clamp(2.5rem, 3.6vw, 3.5rem) 0; }
+.hero {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(2rem, 3vw, 3rem);
+  align-items: center;
+  padding: clamp(2.5rem, 3.6vw, 3.5rem) 0;
+}
 .eyebrow { display: flex; align-items: center; gap: .72rem; font-size: .8rem; font-weight: 700; letter-spacing: .14em; line-height: 1.5; color: var(--accent); text-transform: uppercase; }
 .eyebrow::before { content: ""; width: 1.9rem; height: 2px; background: currentColor; }
-.hero h1 { font-size: clamp(2.2rem, 4.25vw, 3.55rem); letter-spacing: -.045em; line-height: 1.08; margin: .38em 0 .42em -.035em; }
+.hero h1 { font-size: clamp(1.95rem, 3.65vw, 3rem); letter-spacing: -.04em; line-height: 1.1; margin: .38em 0 .42em -.035em; }
 #theme { font: 400 clamp(1.35rem, 2.2vw, 1.9rem)/1.25 var(--serif); letter-spacing: -.035em; }
 #theme em { color: var(--blue); }
-.density { width: 106%; height: auto; margin-left: -2%; pointer-events: none; }
+.density { width: 100%; height: auto; pointer-events: none; }
 .actions { flex-wrap: wrap; gap: 1rem 1.8rem; margin-top: 2rem; }
 .text-link, .button { gap: .6rem; width: fit-content; font-weight: 700; line-height: 1.45; font-size: .96rem; }
 .button { justify-content: center; padding: .83rem 1.25rem; background: var(--accent); color: white; border-radius: .4rem; }
@@ -194,7 +200,6 @@ footer { background: var(--ink); color: #d1d8eb; }
   .menu-toggle[aria-expanded="true"] { color: var(--blue); }
   .has-menu .menu-toggle[aria-expanded="false"] + nav { display: none; }
   #navigation { flex-basis: 100%; flex-wrap: wrap; padding-bottom: .65rem; }
-  .density { width: 102%; }
   .hero .text-link, .hero .button { font-size: .88rem; }
   .hero .button { padding-inline: .85rem; }
   .track h3 { font-size: 1.25rem; }
@@ -208,8 +213,8 @@ footer { background: var(--ink); color: #d1d8eb; }
   #navigation { flex-direction: column; align-items: stretch; gap: 0; max-height: calc(100dvh - 6rem); overflow-y: auto; }
   #navigation a { padding: .75rem .1rem; }
   #navigation .slack { margin-top: .8rem; width: fit-content; }
-  .hero { grid-template-columns: 1fr; padding: 2.6rem 0 1.75rem; }
-  .hero h1 { font-size: clamp(1.62rem, 8.6vw, 3.55rem); }
+  .hero { grid-template-columns: minmax(0, 1fr); padding: 2.6rem 0 1.75rem; }
+  .hero h1 { font-size: clamp(1.5rem, 7.8vw, 2.8rem); }
   #theme { font-size: clamp(1.25rem, 5.4vw, 1.85rem); }
   .hero .actions { margin-top: 1.5rem; }
   .density { width: min(90%, 30rem); margin: 1rem auto 0; }
