@@ -11,7 +11,7 @@ summary: Investigations led by AI agents, with a record of how the research was 
 description: Can an AI agent make progress on a concrete problem in probabilistic inference or generative modeling? We invite reports of largely autonomous investigations, including informative failures.
 format: Use the dedicated AI template. References, disclosure statements and supporting appendices are excluded from the page limit.
 review: Each submission receives one human review and a separate technical review by an AI agent provided by the organizers. The human reviewer assesses the problem, the rationale for AI and the workflow. The AI reviewer examines derivations, code, experiments and evidence. Human reviewers and organizers consider both reviews and make the final decisions.
-presentation: One outstanding submission will receive a ten-minute oral presentation and a prize of either a three-month subscription to an AI research service worth approximately USD 600 or an equivalent Amazon gift card.
+presentation: One outstanding paper will be selected for a ten-minute oral presentation. The authors will receive a three-month subscription to an AI research service worth approximately USD 1,000 or an Amazon gift card of equal value.
 nav: true
 nav_order: 6
 ---
