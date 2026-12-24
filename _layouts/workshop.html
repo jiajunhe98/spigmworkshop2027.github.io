@@ -3,11 +3,12 @@ layout: spigm
 ---
 {% assign calls = site.pages | where: "layout", "call" | sort: "nav_order" %}
 <div class="wrap">
-  <section class="hero" aria-labelledby="theme">
+  <section class="hero" aria-labelledby="workshop-name">
     <div>
       <p class="eyebrow">ICLR 2027 Workshop</p>
-      <h1 id="theme">Belief and <br><em>Change</em></h1>
-      <p class="workshop-name">Structured Probabilistic Inference<br>&amp; Generative Modeling</p>
+      <h1 id="workshop-name">Structured <br>Probabilistic Inference <br>&amp; Generative Modeling</h1>
+      <p id="theme">Belief and <em>Change</em></p>
+      <p class="venue"><strong>{{ site.data.workshop.where }}</strong> <span>{{ site.data.workshop.day }}</span></p>
       <div class="actions">
         <a class="button" href="#submissions">Submission tracks <span aria-hidden="true">↓</span></a>
         <a class="text-link" href="#speakers">Invited speakers <span aria-hidden="true">↓</span></a>
@@ -61,7 +62,6 @@ layout: spigm
       <h2>Invited speakers</h2>
       <a class="text-link" href="{{ '/schedule/' | relative_url }}">View schedule <span aria-hidden="true">→</span></a>
     </div>
-    <p class="venue">ICLR 2027 · {{ site.data.workshop.where }}</p>
     {% assign group = site.data.people.speakers %}
     {% include portraits.html %}
   </section>

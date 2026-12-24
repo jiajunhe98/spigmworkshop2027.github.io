@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT.parent / "assets" / "templates"
 TRACKS = {
     "main": ("Standard Research Track", "4-9", "Disclose AI use under the ICLR 2027 author policy."),
-    "tiny": ("Tiny Paper Track", "1-2", "Papers must be primarily human-authored. Disclose any AI assistance."),
+    "tiny": ("Tiny Paper Track", "3-5", "Papers must be primarily human-authored. Disclose any AI assistance.\nAI-generated papers are not permitted."),
     "ai": ("AI Research Track", "4-9", "Keep the AI header and footer on every page. Document all human intervention."),
 }
 SOURCE = "https://github.com/ICLR/Master-Template/tree/46ed6f4c6cef5b175dde23639e77d44c3463b230/iclr2027"
