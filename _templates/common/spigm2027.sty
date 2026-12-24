@@ -1,0 +1,70 @@
+\NeedsTeXFormat{LaTeX2e}[2020-10-01]
+\ProvidesPackage{spigm2027}[2026/12/24 SPIGM at ICLR 2027]
+% Load after the unmodified ICLR style. The text block, title, fonts,
+% abstract, line numbers, section styles and citations remain ICLR's.
+\RequirePackage{xcolor}
+\newif\ifspigmAI
+\DeclareOption{main}{\def\spigmTrack{Standard Research Track}}
+\DeclareOption{tiny}{\def\spigmTrack{Tiny Paper Track}}
+\DeclareOption{ai}{\spigmAItrue\def\spigmTrack{AI Research Track}}
+\ExecuteOptions{main}
+\ProcessOptions\relax
+\providecommand{\spigmStatus}{\ificlrfinal Workshop paper\else Under review\fi}
+\definecolor{spigmRust}{HTML}{982C19}
+\definecolor{spigmTint}{HTML}{FAF0EB}
+
+% ICLR sets a conference header inside \maketitle. Replace that header
+% only after it runs, including when \iclrfinalcopy is enabled.
+\let\spigmMakeTitle\maketitle
+\renewcommand{\maketitle}{%
+  \spigmMakeTitle
+  \fancyhf{}%
+  \ifspigmAI
+    \pagestyle{empty}%
+  \else
+    \fancyhead[L]{\small SPIGM at ICLR 2027\quad\textbar\quad\spigmTrack}%
+    \fancyhead[R]{\small\itshape\spigmStatus}%
+    \fancyfoot[C]{\thepage}%
+  \fi
+}
+
+\ifspigmAI
+  % Foreground shipout marks survive page breaks, floats, the bibliography,
+  % appendices and \thispagestyle{empty}. Both sit outside the ICLR text area.
+  \AddToShipoutPictureFG{%
+    \AtTextUpperLeft{%
+      \put(0,24){\begingroup
+        \setlength{\fboxsep}{0pt}%
+        \colorbox{spigmRust}{\makebox[\textwidth][l]{%
+          \rule[-6pt]{0pt}{20pt}\hspace{8pt}%
+          \color{white}\sffamily\bfseries\small AI RESEARCH TRACK\hfill
+          \footnotesize SPIGM\enspace /\enspace ICLR 2027 WORKSHOP\hspace{8pt}}}%
+      \endgroup}%
+    }%
+    \AtTextLowerLeft{%
+      \put(0,-15){\color{spigmRust}\rule{\textwidth}{1pt}}%
+      \put(0,-28){\makebox[\textwidth][l]{%
+        \color{spigmRust}\sffamily\footnotesize\bfseries
+        AI RESEARCH TRACK\quad\textbar\quad SPIGM 2027\hfill
+        \normalfont\sffamily\footnotesize\spigmStatus\quad\textbar\quad
+        \textbf{Page \thepage}}}%
+    }%
+  }
+
+  % Concise first-page record. Keep detailed prompts and logs in the appendix.
+  \newcommand{\researchroles}[4]{%
+    \par\begingroup
+    \setlength{\fboxsep}{7pt}%
+    \noindent\colorbox{spigmTint}{%
+      \begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
+        \color{spigmRust}\sffamily\small\bfseries AI AND HUMAN CONTRIBUTIONS\par
+        \normalfont\setlength{\parskip}{2pt}%
+        \textbf{AI system.} #1\par
+        \textbf{AI-led work.} #2\par
+        \textbf{Human input.} #3\par
+        \textbf{Verification.} #4
+      \end{minipage}}%
+    \par\endgroup
+  }
+\fi
+\endinput

@@ -1,16 +1,11 @@
 ---
-layout: default
+layout: spigm
 ---
-<!-- page.html -->
-        <div class="post">
-
-          <header class="post-header">
-            <h1 class="post-title">{{ page.title }}</h1>
-            <p class="post-description">{{ page.description }}</p>
-          </header>
-
-          <article>
-            {{ content }}
-          </article>
-
-        </div>
+<div class="wrap general">
+  <header class="page-head">
+    <p class="eyebrow">SPIGM at ICLR 2027</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="intro">{{ page.description }}</p>{% endif %}
+  </header>
+  <article class="prose">{{ content }}</article>
+</div>

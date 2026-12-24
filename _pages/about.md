@@ -1,16 +1,6 @@
 ---
 layout: workshop
-title: About
+title: Belief and Change
+description: The ICLR 2027 workshop on Structured Probabilistic Inference & Generative Modeling. Explore the program, invited speakers and three submission tracks.
 permalink: /
-subtitle:
-
-profile:
-  align: right
-  image:
-  image_circular: false # crops the image to make it circular
-  address: >
-
-news: true  # includes a list of news items
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: false  # includes social icons at the bottom of the page
 ---

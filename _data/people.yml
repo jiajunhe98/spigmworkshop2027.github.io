@@ -1,0 +1,75 @@
+speakers:
+- name: Saifuddin Syed
+  affiliation: University of British Columbia
+  url: https://www.saifsyed.com/
+  photo: saifuddin.jpg
+- name: Anna Korba
+  affiliation: ENSAE, CREST
+  url: https://akorba.github.io/
+  photo: annakorba.jpg
+- name: Francisco Vargas
+  affiliation: Proxima
+  url: https://scholar.google.com/citations?user=onyk4c8AAAAJ&hl=en
+  photo: francisco.jpg
+- name: Andrew Campbell
+  affiliation: Google DeepMind
+  url: https://andrew-cr.github.io/
+  photo: andrew.jpg
+- name: Eric Nalisnick
+  affiliation: Johns Hopkins University
+  url: https://enalisnick.github.io/
+  photo: eric.jpg
+- name: Diana Cai
+  affiliation: Cornell University
+  url: https://www.dianacai.com/
+  photo: dianacai.jpg
+panelists:
+- name: Mark Goldstein
+  affiliation: Flatiron Institute
+  url: https://marikgoldstein.github.io/
+  photo: markgoldstein.jpg
+- name: Ruqi Zhang
+  affiliation: Purdue University
+  url: https://ruqizhang.github.io/
+  photo: ruqi.jpg
+- name: Sam Power
+  affiliation: University of Bristol
+  url: https://sites.google.com/view/sp-monte-carlo
+  photo: sampower.jpg
+- name: Bowen Jing
+  affiliation: Divergence Labs
+  url: https://bjing2016.github.io/
+  initials: BJ
+- name: Ada Fang
+  affiliation: Harvard University
+  url: https://ada-f.github.io/
+  photo: ada.jpg
+organizers:
+- name: Jiajun He
+  affiliation: University of Cambridge
+  url: https://jiajunhe98.github.io/
+  photo: jiajunhe.jpg
+- name: Paula Cordero Encinar
+  affiliation: Imperial College London
+  url: https://paulaoak.github.io/
+  photo: paula.jpg
+- name: Luhuan Wu
+  affiliation: Johns Hopkins University
+  url: https://luhuanwu.github.io/
+  photo: Luhuan.jpg
+- name: Dinghuai Zhang
+  affiliation: Microsoft Research
+  url: https://zdhnarsil.github.io/
+  photo: dinghuai.jpg
+- name: Denis Blessing
+  affiliation: Karlsruhe Institute of Technology
+  url: https://denisbless.github.io/
+  photo: denis.jpg
+- name: Lester Mackey
+  affiliation: Microsoft Research New England, Stanford University
+  url: https://web.stanford.edu/~lmackey/
+  photo: lester.jpg
+- name: José Miguel Hernández-Lobato
+  affiliation: University of Cambridge
+  url: https://jmhl.org/
+  photo: miguel.jpg

@@ -1,0 +1,64 @@
+% SPIGM 2027 | Standard Research Track | 4-9 pages of main text.
+% Replace the instructions and example reference with your paper.
+\documentclass{article}
+\usepackage{iclr2027_conference,times}
+\usepackage[main]{spigm2027}
+\input{math_commands.tex} % Optional ICLR math notation
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+
+\title{Title of your research paper}
+\author{Author Name \\ Affiliation \\ \texttt{email@example.org}}
+% \iclrfinalcopy  % Uncomment only for the accepted version.
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Summarize the research question, the proposed approach and the most important
+finding in one paragraph. State the conditions under which the finding holds.
+For work in progress, distinguish what you have established from what you plan to test.
+\end{abstract}
+
+% Remove this instruction paragraph before submission.
+\textbf{Standard Research Track.} Submit \textbf{4--9 pages of main text}
+using the ICLR 2027 format. References, appendices and the AI use statement
+are outside this limit. This short example illustrates the layout.
+Replace all instructions with your own text.
+
+\section{Introduction}
+Which problem in probabilistic inference or generative modeling does your
+work address? Explain why the problem matters, how previous approaches
+handle it and what your work contributes. Use narrative citations such as
+\citet{blei2017vi} or parenthetical citations \citep{blei2017vi} as appropriate.
+
+\section{Method}
+Define the target, the assumptions and the notation. Explain the central
+idea and show how it changes the inference procedure, model or analysis.
+Include enough detail for a reader to implement the method or check the argument.
+
+\section{Evidence}
+Present the analysis or experiments that support each claim. For example,
+when comparing samplers, specify the target distribution, the computational
+budget and the error measure. Explain how you chose baselines and quantified
+uncertainty. For theoretical work, state the result and its assumptions precisely.
+
+\section{Discussion and limitations}
+Explain what the evidence establishes, where the method fails and which
+questions remain open. Identify any points on which feedback at the workshop
+would be particularly useful.
+
+% Keep this section. Complete the corresponding OpenReview fields as well.
+\subsection*{AI use statement}
+Follow the \href{https://iclr.cc/Conferences/2027/AIPolicyForAuthors}{ICLR 2027
+AI Policy for Authors}. Describe any reportable AI use, including how you
+checked the generated material. Indicate unused or inapplicable tasks as
+appropriate. The human authors are responsible for accuracy, originality,
+attribution and the validity of all claims and artifacts.
+
+\bibliographystyle{iclr2027_conference}
+\bibliography{references}
+
+% \appendix
+% \section{Additional proofs or experiments}
+\end{document}

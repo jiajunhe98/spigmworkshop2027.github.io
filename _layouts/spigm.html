@@ -1,0 +1,58 @@
+{% assign workshop = site.data.workshop %}
+{% assign navigation = site.pages | where: "nav", true | sort: "nav_order" %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · SPIGM at ICLR 2027</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/spigm.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/workshop.css' | relative_url }}">
+  {% if page.redirect %}<meta http-equiv="refresh" content="3; url={{ '/' | relative_url }}">{% endif %}
+  <script defer src="{{ '/assets/js/workshop.js' | relative_url }}"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="SPIGM 2027 home">
+        <img src="{{ '/assets/img/spigm.svg' | relative_url }}" width="44" height="41" alt="">
+        <span>SPIGM <span class="year">2027</span></span>
+      </a>
+      <button type="button" class="menu-toggle" aria-controls="navigation" aria-expanded="false">
+        Menu <span aria-hidden="true"></span>
+      </button>
+      <nav id="navigation" aria-label="Main">
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
+        {% for item in navigation %}
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.nav_label | default: item.title }}</a>
+        {% endfor %}
+        <a class="slack" href="{{ workshop.slack }}" target="_blank" rel="noopener noreferrer">Join Slack <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">{{ content }}</main>
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <strong>SPIGM at ICLR 2027</strong>
+        <a href="{{ workshop.slack }}" target="_blank" rel="noopener noreferrer">Join the SPIGM Slack <span aria-hidden="true">↗</span></a>
+      </div>
+      <div>
+        <strong>Workshop</strong>
+        <a href="{{ '/#speakers' | relative_url }}">Speakers</a>
+        <a href="{{ '/#panel' | relative_url }}">Panel</a>
+        <a href="{{ '/#organizers' | relative_url }}">Organizers</a>
+      </div>
+      <div>
+        <strong>Contact the organizers</strong>
+        <a href="mailto:jh2383@cam.ac.uk">jh2383@cam.ac.uk</a>
+        <a href="mailto:paula.cordero-encinar22@imperial.ac.uk">paula.cordero-encinar22@imperial.ac.uk</a>
+        <a href="mailto:lwu86@jh.edu">lwu86@jh.edu</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
