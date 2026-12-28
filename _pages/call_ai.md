@@ -41,12 +41,12 @@ Consider how AI shaped the ideas, methods and interpretation of results. AI can 
     <tr>
       <th scope="row">2</th>
       <td>You propose the idea. AI designs the method and experiments and writes most of the code and the paper. You verify the results.</td>
-      <td>Both</td>
+      <td>Either</td>
     </tr>
     <tr>
       <th scope="row">3</th>
       <td>Over several discussions, AI suggests a key step in a derivation or a new algorithm. You develop the idea further and verify it.</td>
-      <td>Both</td>
+      <td>Either</td>
     </tr>
     <tr>
       <th scope="row">4</th>
@@ -66,7 +66,7 @@ Consider how AI shaped the ideas, methods and interpretation of results. AI can 
   </tbody>
 </table>
 
-These examples are a guide. **Both** means either the [Standard Research Track]({{ '/submissions/' | relative_url }}) or the AI Research Track is a good fit. There is no sharp boundary between human-led and AI-led research. Choose the track that best fits your work and clearly disclose what you and the AI each contributed.
+These examples are a guide. **Either** means you can choose the [Standard Research Track]({{ '/submissions/' | relative_url }}) or the AI Research Track. There is no sharp boundary between human-led and AI-led research. Choose the track that best fits your work and clearly disclose what you and the AI each contributed.
 
 If AI only helped with writing, literature search or coding, we recommend the Standard Research Track. A general-purpose agent is in scope when it investigates a concrete [workshop problem]({{ '/submissions/#topics' | relative_url }}).
 
