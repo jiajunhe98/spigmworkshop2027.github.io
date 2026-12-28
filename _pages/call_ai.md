@@ -7,8 +7,8 @@ track: ai
 track_name: AI Research Track
 anchor: ai-research-track-experimental
 length: 4–9
-summary: Investigations led by AI agents, with a record of how the research was done and verified.
-description: Can an AI agent make progress on a concrete problem in probabilistic inference or generative modeling? We invite reports of largely autonomous investigations, including informative failures.
+summary: Studies where AI helps develop a scientific idea, designs a method or leads an investigation.
+description: We welcome work in probabilistic inference and generative modeling where AI makes a substantive scientific contribution. You might develop a proof with an AI assistant or ask an autonomous agent to investigate an open question.
 format: Use the dedicated AI template. References, disclosure statements and supporting appendices are excluded from the page limit.
 review: Each report receives one human review and a separate technical review from an AI agent provided by the organizers. The agent checks derivations, code, experiments and supporting evidence. The human reviewer evaluates the scientific question and workflow and independently checks any concerns the agent raises. Human reviewers and organizers make all acceptance decisions.
 presentation: One outstanding paper will be selected for a ten-minute oral presentation. The authors will receive a three-month subscription to an AI research service worth approximately USD 1,000 or an Amazon gift card of equal value.
@@ -16,18 +16,64 @@ nav: true
 nav_order: 6
 ---
 
-## Is this the right track?
+## Why we created this track
 
-You may use language models and research agents that can call tools, run experiments or analyze results. You may choose the problem and design the initial workflow. The AI system should carry out the investigation with minimal human intervention. **Document when and how people intervened.**
+We created this track to explore how AI is changing the way we do research today and how we might work with AI in the future.
 
-If AI only assisted with drafting, literature search or coding, submit to the [Standard Research Track]({{ '/submissions/' | relative_url }}). A general-purpose research agent is in scope only when it investigates a concrete [workshop problem]({{ '/submissions/#topics' | relative_url }}).
+Suppose an AI agent proposes a new sampler. What persuades the authors to try it? If it misses a mode, who spots the problem and designs the next test? By comparing how different teams tackled questions like these, including what went wrong, we hope to learn which decisions researchers can delegate to AI, where human judgment matters and how to verify the findings.
+
+<h2 id="is-this-the-right-track">Which track should I choose?</h2>
+
+Consider how AI shaped the ideas, methods and interpretation of results. AI can write most of the code yet play a limited scientific role. A single insight from AI can change the course of a project, even when you guide the work at every stage.
+
+<table class="track-examples" aria-labelledby="is-this-the-right-track">
+  <thead>
+    <tr><th scope="col" aria-label="Example number">#</th><th scope="col">Research workflow</th><th scope="col">Recommended track</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">1</th>
+      <td>You propose the idea and design the method and experiments. AI writes most of the code and the paper.</td>
+      <td class="standard">Standard</td>
+    </tr>
+    <tr>
+      <th scope="row">2</th>
+      <td>You propose the idea. AI designs the method and experiments and writes most of the code and the paper. You verify the results.</td>
+      <td>Both</td>
+    </tr>
+    <tr>
+      <th scope="row">3</th>
+      <td>Over several discussions, AI suggests a key step in a derivation or a new algorithm. You develop the idea further and verify it.</td>
+      <td>Both</td>
+    </tr>
+    <tr>
+      <th scope="row">4</th>
+      <td>You choose a research direction and relevant papers. AI proposes a research idea. You select it and guide the project throughout. AI implements the method, runs experiments and analyzes the results. You verify the work.</td>
+      <td class="ai">AI Research</td>
+    </tr>
+    <tr>
+      <th scope="row">5</th>
+      <td>You pose a scientific question. An AI agent independently explores several approaches and uses each experiment’s results to decide what to try next.</td>
+      <td class="ai">AI Research</td>
+    </tr>
+    <tr>
+      <th scope="row">6</th>
+      <td>An AI agent independently reviews the literature, identifies a problem, proposes a hypothesis, conducts the study and writes the paper. You oversee the work and verify the findings.</td>
+      <td class="ai">AI Research</td>
+    </tr>
+  </tbody>
+</table>
+
+These examples are a guide. **Both** means either the [Standard Research Track]({{ '/submissions/' | relative_url }}) or the AI Research Track is a good fit. There is no sharp boundary between human-led and AI-led research. Choose the track that best fits your work and clearly disclose what you and the AI each contributed.
+
+If AI only helped with writing, literature search or coding, we recommend the Standard Research Track. A general-purpose agent is in scope when it investigates a concrete [workshop problem]({{ '/submissions/#topics' | relative_url }}).
 
 ## Report format
 
 **Keep the AI Research Track header and footer on every page**, including references and appendices. Complete the first-page summary of the AI system, its work, human input and verification. We recommend organizing the report into four parts.
 
 1. **Research problem.** State why the question matters and what would count as meaningful progress.
-2. **Why AI for this problem?** Explain which steps you chose to automate and why an agent might help.
+2. **Why AI for this problem?** Explain which parts of the research you chose to pursue with AI and why.
 3. **AI prompts and research workflow.** Identify each system and model version. Document prompts, tools, resources, decisions and human interventions. Include code and relevant interaction records so others can inspect the process and reproduce the central results.
 4. **AI-developed methods and results.** Present the derivations, methods or experiments. Distinguish AI contributions from human corrections. Explain how you validated the claims and describe failures and limitations.
 

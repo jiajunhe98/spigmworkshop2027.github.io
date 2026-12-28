@@ -37,4 +37,4 @@ Follow the [ICLR 2027 AI Policy for Authors](https://iclr.cc/Conferences/2027/AI
 
 Human authors are responsible for accuracy, originality, attribution and the validity of all claims and artifacts. Violations of the disclosure or research integrity requirements may lead to desk rejection.
 
-If an AI system conducted the substantive scientific investigation, see the [Call for AI Research]({{ '/submissions/ai-research/' | relative_url }}).
+If AI helped develop your research idea, design a method or interpret results, the [AI Research Track]({{ '/submissions/ai-research/' | relative_url }}) may also be a good fit. [Compare six examples to help you choose a track]({{ '/submissions/ai-research/#is-this-the-right-track' | relative_url }}).

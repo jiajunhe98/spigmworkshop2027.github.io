@@ -108,6 +108,7 @@ strong { color: var(--ink); }
 .track:hover h3 { color: var(--accent); }
 .track p { color: var(--copy); line-height: 1.52; }
 .track-note, .venue { margin-top: 1.2rem; font-size: .95rem; color: var(--muted); }
+.track-note + .track-note { margin-top: .35rem; }
 .venue { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.1rem; font-size: 1rem; }
 .venue span { display: flex; align-items: center; gap: 1.1rem; }
 .venue span::before { content: ""; height: 1em; width: 1px; background: var(--line); }
@@ -166,6 +167,24 @@ table { border-collapse: collapse; width: 100%; font-size: 1rem; margin-top: 2re
 th, td { padding: .9rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
 thead { background: var(--ink); color: white; }
 tbody th { font-variant-numeric: tabular-nums; width: 12rem; white-space: nowrap; }
+.call.ai article { container-type: inline-size; }
+.track-examples { line-height: 1.5; }
+.track-examples th, .track-examples td { padding: .9rem .7rem; }
+.track-examples th:first-child { width: 2.6rem; text-align: center; }
+.track-examples th:last-child { width: 9.6rem; overflow-wrap: normal; }
+.track-examples tbody th { color: var(--muted); }
+.track-examples td:last-child { font-weight: 700; color: var(--ink); }
+.track-examples td.standard { color: var(--blue); }
+.track-examples td.ai { color: var(--accent); }
+@container (max-width: 30rem) {
+  .track-examples { display: block; font-size: 1rem; }
+  .track-examples thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .track-examples tbody { display: block; border-top: 1px solid var(--line); }
+  .track-examples tr { display: grid; grid-template-columns: auto 1fr; gap: .4rem .6rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+  .track-examples th:first-child, .track-examples td { width: auto; padding: 0; border: 0; }
+  .track-examples td:first-of-type { grid-area: 2 / 1 / 3 / -1; }
+  .track-examples td:last-child::before { content: "Recommended track · "; color: var(--muted); font-size: .88rem; font-weight: 400; }
+}
 tr.break { background: #f0f0ef; }
 .prose td ul { list-style: none; padding: 0; margin-top: .45rem; font-size: .95em; }
 .prose td li { margin: 0; }
