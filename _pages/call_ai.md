@@ -18,9 +18,11 @@ nav_order: 6
 
 ## Why we created this track
 
-We created this track to explore how AI is changing the way we do research today and how we might work with AI in the future.
+AI is changing how we conduct scientific research, from formulating research questions and developing new theories to designing and conducting experiments.
 
-Suppose an AI agent proposes a new sampler. What persuades the authors to try it? If it misses a mode, who spots the problem and designs the next test? By comparing how different teams tackled questions like these, including what went wrong, we hope to learn which decisions researchers can delegate to AI, where human judgment matters and how to verify the findings.
+**What can AI already contribute to scientific discovery in probabilistic inference and generative modeling? How can we make the most of its capabilities today? What might scientific research look like in the future?**
+
+We created the AI Research Track to explore these questions. We welcome a broad spectrum of human–AI collaboration, including fully autonomous research. By bringing together diverse approaches, experiences, successes and failures, we hope to spark discussion about the future of scientific research in our community.
 
 <h2 id="is-this-the-right-track">Which track should I choose?</h2>
 
