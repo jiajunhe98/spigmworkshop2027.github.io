@@ -83,8 +83,47 @@ If AI only helped with writing, literature search or coding, we recommend the St
 
 AI may generate the report. Human authors remain fully responsible for its accuracy, originality, attribution and validity. In the AI use statement, describe who did what, how the human authors checked the claims, citations and code, and what remains unverified. **Each author may appear on at most two AI Research Track submissions.**
 
-## Evaluation
-
-Reviewers will assess scientific significance, the strength of the evidence and transparency. An unsuccessful investigation can make a valuable contribution if it yields scientific or methodological insight. Autonomy alone does not establish merit.
+<section class="ai-faq" id="faq" aria-labelledby="evaluation">
+  <h2 id="evaluation">Frequently asked questions</h2>
+  <details>
+    <summary>Do the Standard and AI Research Tracks have the same acceptance criteria?</summary>
+    <div class="faq-answer">
+      <p>Both tracks uphold the same standards of scientific rigor, significance and research integrity. However, they differ in what constitutes a meaningful contribution.</p>
+      <p>For the <strong>Standard Research Track</strong>, reviewers primarily assess the scientific significance, technical soundness and clarity of the work, consistent with previous editions of SPIGM.</p>
+      <p>For the <strong>AI Research Track</strong>, reviewers will first assess compliance with the track requirements, including clear and comprehensive disclosure of AI and human contributions. The evaluation will then focus on the following aspects.</p>
+      <ul>
+        <li><strong>Research direction and problem selection.</strong> How important, interesting and well motivated is the scientific question being investigated?</li>
+        <li><strong>Significance of the findings.</strong> Do the results meaningfully advance our understanding of the scientific problem or of AI-driven research? What have we learned from this investigation that we did not know before, and why does it matter?</li>
+        <li><strong>Critical assessment of the findings.</strong> How thoroughly have the authors and/or AI systems assessed the significance and implications of their own findings? Have they critically examined whether the observed improvements are meaningful, considered alternative explanations, identified limitations and questioned their own conclusions? Do they demonstrate an appropriate understanding of what the results establish and what remains uncertain?</li>
+        <li><strong>AI involvement and transparency.</strong> What scientific contributions did AI make? Are the roles of AI and human researchers, including human interventions and corrections, clearly documented?</li>
+        <li><strong>Evaluation rigor and integrity.</strong> Does the evaluation genuinely measure progress toward the stated scientific objective? What safeguards were taken against information leakage, exploitation of evaluation metrics, unintended shortcuts and selective reporting?</li>
+        <li><strong>Scientific validity and verification.</strong> Are the conclusions supported by sufficient evidence? How have the authors independently verified the derivations, implementations and experimental results produced by AI?</li>
+        <li><strong>Reproducibility and auditability.</strong> Are sufficient prompts, interaction records, code and experimental details provided for reviewers to inspect the research process and reproduce the central findings?</li>
+        <li><strong>(Optional) Insights into AI-driven research.</strong> What can we learn from this investigation about the capabilities and limitations of AI in conducting scientific research?</li>
+      </ul>
+      <p>Methodological novelty and the originality of the proposed solution carry less weight in this track. <strong>The scientific significance of the findings remains a central criterion for acceptance.</strong> A rigorously conducted investigation that yields little scientific or methodological insight is unlikely to meet the acceptance criteria. Similarly, a higher degree of AI autonomy does not, in itself, imply a stronger contribution.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Will reviewers know which track they are reviewing for?</summary>
+    <div class="faq-answer">
+      <p>Yes. Reviewers will be informed of the submission track and will evaluate each paper according to the corresponding criteria.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Failure cases in AI-driven research</summary>
+    <div class="faq-answer">
+      <p>We also welcome submissions to the AI Research Track that investigate when, how and why AI systems fail in scientific research. Examples include the following.</p>
+      <ul>
+        <li><strong>Evaluation hacking</strong>, such as exploiting loopholes in evaluation protocols or information leakage to achieve misleading improvements.</li>
+        <li><strong>Scientific reasoning failures</strong>, such as incorrect derivations, unjustified assumptions or conclusions unsupported by experimental evidence.</li>
+        <li><strong>Failures of scientific exploration</strong>, such as repeatedly pursuing unproductive directions or failing to revise hypotheses in response to contradictory evidence.</li>
+      </ul>
+      <p><strong>A failure alone does not constitute a meaningful contribution.</strong> Simply demonstrating that an AI-proposed method performs poorly is insufficient. A valuable failure case should yield substantive insights into why the approach failed, reveal a previously unrecognized limitation, challenge an existing assumption or inform future research practices.</p>
+      <p>We encourage authors to document and analyze these failures, investigate their underlying causes and discuss potential mitigation strategies. A successful mitigation is not required for acceptance. Apparent improvements resulting from such failures must not be presented as genuine scientific advances.</p>
+      <p>Submissions whose primary contribution is a failure case should use the title format <strong>“A failure case of XXX”</strong>.</p>
+    </div>
+  </details>
+</section>
 
 After the workshop, we’ll publish a summary of what worked, where human intervention was necessary and what the two reviews contributed.
