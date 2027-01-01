@@ -94,7 +94,26 @@ strong { color: var(--ink); }
 .text-link span, .button span, .slack span { font: 1.2rem/1 Arial, sans-serif; }
 .text-link span { color: var(--accent); }
 .block { padding-block: var(--space); border-top: 1px solid var(--line); }
-#submissions { padding-top: clamp(2.25rem, 3.4vw, 3.25rem); }
+.invitation {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(18rem, 1fr);
+  gap: clamp(1.6rem, 3vw, 3rem);
+  align-items: center;
+  padding: clamp(1.3rem, 2.6vw, 2.3rem);
+  margin-bottom: clamp(2rem, 3vw, 3rem);
+  background: #fcf0e9;
+  border-top: 3px solid var(--accent);
+  border-radius: .6rem;
+}
+.invitation h2 { font-size: clamp(1.85rem, 2.8vw, 2.5rem); margin: .48rem 0 .75rem; }
+.invitation p:not(.eyebrow) { color: var(--copy); line-height: 1.48; }
+.invitation-copy > p:not(.eyebrow) { max-width: 38rem; font-size: 1.065rem; }
+.invitation .actions { gap: .9rem 1.5rem; margin-top: 1.2rem; }
+.invitation .text-link { color: var(--accent); }
+.invitation .button { padding: .7rem 1rem; }
+.invitation-award { border-left: 1px solid #dfb9a9; padding-left: clamp(1.6rem, 3vw, 3rem); }
+.invitation-award h3 { color: var(--accent); font-size: clamp(1.18rem, 1.8vw, 1.5rem); margin-bottom: .68rem; text-wrap: balance; }
+#submissions { padding-top: 0; border-top: 0; }
 .section-heading { justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .deadline { flex-wrap: wrap; gap: .45rem; font-size: .96rem; color: var(--copy); }
 .deadline svg { color: var(--blue); margin-right: .1rem; }
@@ -168,6 +187,9 @@ th, td { padding: .9rem 1rem; text-align: left; vertical-align: top; border-bott
 thead { background: var(--ink); color: white; }
 tbody th { font-variant-numeric: tabular-nums; width: 12rem; white-space: nowrap; }
 .call.ai article { container-type: inline-size; }
+
+.ai-sponsorship { border-left: 3px solid var(--accent); padding: .8rem 1rem; background: #fcf0e9; border-radius: 0 .35rem .35rem 0; }
+.ai-sponsorship a { font-weight: 700; text-underline-offset: .18em; }
 
 /* AI Research FAQ */
 .ai-faq-link {
@@ -291,6 +313,11 @@ footer { background: var(--ink); color: #d1d8eb; }
   #theme { font-size: clamp(1.25rem, 5.4vw, 1.85rem); }
   .hero .actions { margin-top: 1.5rem; }
   .density { width: min(90%, 30rem); margin: 1rem auto 0; }
+  .invitation { grid-template-columns: 1fr; gap: 1.35rem; }
+  .invitation-copy > p:not(.eyebrow) { font-size: 1rem; }
+  .invitation .button, .invitation .text-link { font-size: .9rem; }
+  .invitation .button { padding-inline: .8rem; }
+  .invitation-award { border-left: 0; padding-left: 0; border-top: 1px solid #dfb9a9; padding-top: 1.15rem; }
   .track-grid { grid-template-columns: 1fr; }
   .track { padding: 1.35rem; }
   .track h3 { font-size: 1.4rem; margin-block: .85rem .35rem; }
